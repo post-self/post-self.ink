@@ -19,17 +19,17 @@ title: Systime
 
 You can use this form to convert to/from [systime](https://wiki.post-self.ink/wiki/Systime). This also includes dates in the Hebrew calendar, given their use in a few Post-Self projects.
 
------
-
 <div class="systime-form" style="text-align: center;">
+    <h2>Systime</h2>
     <input type="text" id="systime" value="systime 1+21" /><br>
     <input type="button" id="convertSystime" value="Convert systime..." />
-    <hr>
+    <h2>Gregorian date</h2>
     <input type="date" id="date" value="2125-01-21" /><br>
     <input type="button" id="convertDate" value="Convert date..." />
-    <hr>
+    <h2>Extra information<h2>
+    <h3>Day of week</h3>
     <input type="text" id="dow" value="Sunday" disabled />
-    <hr>
+    <h3>Hebrew date</h3>
     <input type="text" id="hebrew" value="16 Shevat, 5885" disabled />
     <div id="output" />
 </div>
