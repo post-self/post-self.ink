@@ -3,10 +3,7 @@
   <main id="main" class="story">
     <h2>{{ .Title }}</h2>
     <h3 class="author">{{ .Params.author | markdownify }}</h3>
-    <div class="textstats">
-        <span class="wordcount">~{{ lang.FormatNumber 0 .FuzzyWordCount }} words</span>
-        <span class="readingtime">~{{ .ReadingTime }} minutes</span>
-    </div>
+    {{ partial "textstats.html" . }}
     <hr/>
     <h2 class="character">{{ .Params.character }}</h2>
     {{ if .Params.cw }}<div class="cw">{{ .Params.cw }}</div>{{ end }}
