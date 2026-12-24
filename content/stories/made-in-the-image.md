@@ -1,7 +1,7 @@
 ---
 title: Made in the Image
 author: Madison Rye Progress
-character: What Right Have I — 2382
+character: What Right Have I — 2282
 type: story
 ---
 
